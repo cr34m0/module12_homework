@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Yeseva+One&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Slider</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="slider">
+        <div class="slider__tabs"></div>
+
+        <div class="slider__container">
+          <div class="slider__container-inner">
+            <div class="slider__item slide" data-title="Rostov-on-Don, Admiral">
+              <div class="slide__info">
+                <h1 class="slide__title">Completed projects</h1>
+                <p class="slide__subtitle">
+                  Only a small part of the work performed by our company is presented on the site. For 14 years on in
+                  the construction market we have made happy more than 1000 families
+                </p>
+
+                <div class="slide__meta">
+                  <div>
+                    <h3 class="slide__meta-title">City:</h3>
+                    <p class="slide__meta-subtitle">Rostov-on-Don</p>
+                    <p class="slide__meta-subtitle">LCD admiral</p>
+                  </div>
+                  <div>
+                    <h3 class="slide__meta-title">apartment area:</h3>
+                    <p class="slide__meta-subtitle">81 m2</p>
+                  </div>
+                  <div>
+                    <h3 class="slide__meta-title">Repair time:</h3>
+                    <p class="slide__meta-subtitle">3.5 months</p>
+                  </div>
+                  <div>
+                    <h3 class="slide__meta-title">Repair Cost:</h3>
+                    <p class="slide__meta-subtitle">Upon request</p>
+                  </div>
+                </div>
+              </div>
+              <img class="slide__image" src="/assets/room1.png" alt="room1" />
+            </div>
+
+            <div class="slider__item slide" data-title="Sochi Thieves">
+              <div class="slide__info">
+                <h1 class="slide__title">Completed projects</h1>
+                <p class="slide__subtitle">
+                  Only a small part of the work performed by our company is presented on the site. For 14 years on in
+                  the construction market we have made happy more than 1000 families
+                </p>
+
+                <div class="slide__meta">
+                  <div>
+                    <h3 class="slide__meta-title">City:</h3>
+                    <p class="slide__meta-subtitle">Sochi</p>
+                    <p class="slide__meta-subtitle">Thieves</p>
+                  </div>
+                  <div>
+                    <h3 class="slide__meta-title">apartment area:</h3>
+                    <p class="slide__meta-subtitle">105 m2</p>
+                  </div>
+                  <div>
+                    <h3 class="slide__meta-title">Repair time:</h3>
+                    <p class="slide__meta-subtitle">4 months</p>
+                  </div>
+                  <div>
+                    <h3 class="slide__meta-title">Repair Cost:</h3>
+                    <p class="slide__meta-subtitle">Upon request</p>
+                  </div>
+                </div>
+              </div>
+              <img class="slide__image" src="/assets/room2.png" alt="room2" />
+            </div>
+
+            <div class="slider__item slide" data-title="Rostov-on-Don Patriotic">
+              <div class="slide__info">
+                <h1 class="slide__title">Completed projects</h1>
+                <p class="slide__subtitle">
+                  Only a small part of the work performed by our company is presented on the site. For 14 years on in
+                  the construction market we have made happy more than 1000 families
+                </p>
+
+                <div class="slide__meta">
+                  <div>
+                    <h3 class="slide__meta-title">City:</h3>
+                    <p class="slide__meta-subtitle">Rostov-on-Don</p>
+                    <p class="slide__meta-subtitle">Patriotic</p>
+                  </div>
+                  <div>
+                    <h3 class="slide__meta-title">apartment area:</h3>
+                    <p class="slide__meta-subtitle">93 m2</p>
+                  </div>
+                  <div>
+                    <h3 class="slide__meta-title">Repair time:</h3>
+                    <p class="slide__meta-subtitle">3 months</p>
+                  </div>
+                  <div>
+                    <h3 class="slide__meta-title">Repair Cost:</h3>
+                    <p class="slide__meta-subtitle">Upon request</p>
+                  </div>
+                </div>
+              </div>
+              <img class="slide__image" src="/assets/room3.png" alt="room3" />
+            </div>
+          </div>
+        </div>
+
+        <div class="slider__controls">
+          <button class="slider__prev button">
+            <svg width="42" height="14" viewBox="0 0 42 14" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M6.63807 13.2761L2.29917e-05 6.63811L6.63807 6.45765e-05L7.58563 0.947633L1.89516 6.63811L7.58563 12.3286L6.63807 13.2761Z"
+                fill="currentColor"
+              />
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M0.947579 5.96825L41.4556 5.96825L41.4556 7.30832L0.947578 7.30831L0.947579 5.96825Z"
+                fill="currentColor"
+              />
+            </svg>
+          </button>
+
+          <div class="slider__navigation dots"></div>
+
+          <button class="slider__next button">
+            <svg width="42" height="14" viewBox="0 0 42 14" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M34.8175 0L41.4556 6.63804L34.8175 13.2761L33.87 12.3285L39.5604 6.63804L33.87 0.947567L34.8175 0Z"
+                fill="currentColor"
+              />
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M40.508 7.30795L-1.17152e-07 7.30794L0 5.96788L40.508 5.96788L40.508 7.30795Z"
+                fill="currentColor"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="./slider.js"></script>
+    <script>
+      const slider = document.querySelector(".slider");
+
+      initSlider(slider, { allowKeyboard: true });
+    </script>
+  </body>
+</html>
